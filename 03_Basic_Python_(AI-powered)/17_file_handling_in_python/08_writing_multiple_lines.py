@@ -2,7 +2,7 @@
 # *********** WRITING MULTIPLE LINES ***********
 # writelines(): Used to write a list (or iterable) of strings to a file.
 
-# Note: writelines() does NOT automatically add newline characters ('\n')
+# Note: writelines() does not automatically add newline characters ('\n')
 # between items, so we include '\n' inside each string where needed.
 
 # Syntax:

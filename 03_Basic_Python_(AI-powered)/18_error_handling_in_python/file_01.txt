@@ -1,0 +1,1 @@
+This is a file that used for understand try and except block in error handling.
