@@ -1,0 +1,15 @@
+***************** CHATGPT: ChatGPT is he Conversational Foundation *****************
+**************************************************************************
+
+******* AI POWERED CODE GENERATION *******
+
+01). USED FOR: Explaining concepts, debugging snippets, and generating boilerplate
+accross languages.
+
+02). BEYOND CODE: Handles documentations, test cases, and archituctural discussion
+effectivelly.
+
+03). LIMITATION: Lacks real-time project context; requires manual workflow integration 
+(context need to be given manually)
+
+ 

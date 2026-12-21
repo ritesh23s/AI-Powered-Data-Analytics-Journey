@@ -1,0 +1,21 @@
+***************** IDE Integrated AI Development *****************
+*****************************************************************
+
+********** IDE-NATIVE INTEGRATION **********
+Its a tool like Github Copilot are directly integrated into code editors.
+
+They , suggest code while you type
+then, it complete functions automatically and understand patterns within your codebase 
+Speed up repetitive coding tasks.
+
+These tools work in real-time inside the IDE.
+
+
+***** Inline suggestions at your fingertips *****
+01). SEAMLESS INTEGRATION: Real time code completions as you type, understanding local
+context.
+
+02). PRODUCTIVITY BOOST: Predivtive suggetions for functions, loops, and algorithms
+without breking flow.
+
+03). TRADE-OFFs: Requires active filtering for code quality and licensing compliance.
