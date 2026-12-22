@@ -3,7 +3,7 @@
 
 # The input() Function - The input() function pouses the program and waits for the user to type something. 
 # Example - 
-name = input()
+name = input("input function(Enter name): ")
 print(name) 
 
 # Whatever the user types is stored in the variable "name"

@@ -11,5 +11,7 @@ print("MEMBERSHIP OPERATORS")
 # 01).
 name = "shubh"
 print ("s" in name)
+# Output: True
 
 print("s" not in name)
+# Output: False

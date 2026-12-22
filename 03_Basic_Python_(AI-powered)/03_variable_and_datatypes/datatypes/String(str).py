@@ -3,4 +3,6 @@
 city = "Delhi"
 email = 'theshubhlab@gmail.com'
 
+print(city)
+print(email)
 # Note - String are heavily used for names, cities, emails, and categories

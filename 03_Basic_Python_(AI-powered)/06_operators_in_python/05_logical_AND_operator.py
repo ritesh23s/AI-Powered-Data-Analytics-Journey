@@ -24,12 +24,14 @@ print("01). Logical AND Operator")
 A = 12
 B = 6
 print(A > B and A / B == 2)
+# Output: True
 
 print("Q 01).")
 # Q 01).Write a Python program to check whether both numbers are positive using the Logical AND (and) operator.
 a = 15
 b = 20
 print(a > 0 and b > 0)
+# Output: True
 
 print("Q 02).")
 # Q 02). Write a Python program to check whether a student has passed in both subjects. 
@@ -38,21 +40,25 @@ print("Q 02).")
 math = 45
 science = 38
 print(math >= 33 and science >= 33)
+# Output: True
 
 print("Q 03).")
 # Q 03). Write a Python program to check whether a person's age is strictly between 18 and 60.
 age = 25
 print(age > 18 and age < 60)
+# Output: True
 
 print("Q 04).")
 # Q 04). Write a Python program to check whether a number is greater than 100 and less than 500.
 num = 250
 print(num > 100 and num < 500)
+# Output: True
 
 print("Q 05).")
 # Q 05). Write a Python program to check whether a number is divisible by 2 and 5.
 num1 = 40
 print(num1%2 == 0 and num1%5 == 0)
+# Output: True
 
 print("Q 06).")
 # Q 06). Write a Python program to check whether an employee is eligible for a bonus.
@@ -62,6 +68,7 @@ print("Q 06).")
 experience = 6
 salary = 45000
 print(experience >= 5 and salary < 50000)
+# Output: True
 
 print("Q 07).")
 # Q 07). Write a Python program to check whether a product is eligible for free delivery.
@@ -71,6 +78,7 @@ print("Q 07).")
 price = 1500
 stock = 25
 print(price >= 1000 and stock > 0)
+# Output: True
 
 print("Q 08).")
 # Q 08). Write a Python program to check whether a voter is eligible to vote.
@@ -79,8 +87,8 @@ print("Q 08).")
 # 2. Citizenship = True
 age1 = 20
 citizenship = True
-print( age1 >= 18 and citizenship == True)
-
+print( age1 >= 18 and citizenship)
+# Output: True
 
 print("Q 09).")
 # Q 09). Write a Python program to check whether a person can apply for a driving license.
@@ -89,7 +97,8 @@ print("Q 09).")
 # 2. Medical Test = True 
 age2 = 22
 medical_test = True
-print(age2 >= 18 and medical_test == True)
+print(age2 >= 18 and medical_test)
+# Output: True
 
 print("Q 10).")
 # Q 10). Write a Python program to check whether a sales report is valid.
@@ -99,3 +108,4 @@ print("Q 10).")
 total_sales = 65000
 total_orders = 120
 print(total_sales > 50000 and total_orders > 100)
+# Output: True
