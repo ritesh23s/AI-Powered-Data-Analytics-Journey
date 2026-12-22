@@ -1,0 +1,16 @@
+***************** ChatGPT SETUP AND TIPS *****************
+**********************************************************
+
+************* What is ChatGPT: ************* 
+ChatGPT is an AI model that can understand natural language and
+generate human like responses. including code, explainations and solutions to problems.
+
+
+ChatGPT VS Other AI Tools:
+
+In my personal opinion ChatGPT is overall batter than tools like Gimini and claude.
+
+Claude is very good specifically for coding tasks, but ChatGPT feel more balanced and
+reliable across coding, explaination, reasoning, and learning usecase.
+
+This comparison is purely my personal opinion based on 2022 - 2026 usage experience.

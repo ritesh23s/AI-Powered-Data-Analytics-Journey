@@ -1,0 +1,12 @@
+***************** GENERATING PYTHON CODE WITH ChatGPT *****************
+***********************************************************************
+
+ChatGPT can generate python code or any programing languages code for a wide range
+of task.
+for example:
+            01). You can ask you to build a simple calculator, a guide based calculator
+            using Tkiner - small automation scripts - Data processing programs.
+
+            Using a basic prompt like:
+                    Create a calculator GUI using Tkiner in Python
+                    it can already generate working code.

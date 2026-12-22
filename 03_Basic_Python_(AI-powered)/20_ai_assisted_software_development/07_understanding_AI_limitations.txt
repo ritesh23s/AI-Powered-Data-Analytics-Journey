@@ -1,0 +1,20 @@
+***************** UNDERSTANDING AI LIMITATIONS *****************
+****************************************************************
+
+As your problems becomes more complex, unique, or loosely defined, it becomes
+harder for AI to generate exactly what your expect.
+
+However, even in such cases, AI often surprises you with: 
+Well structured code Logical approaches - Usefull starting points
+
+The key is to guide the AI with clear prompts and gradually refine the output.
+
+
+
+********** FINAL ADVICE ********** 
+ChatGPT is a powerfull development assistant, not a replacement for thinking.
+
+Always- Read the generated code - Understand the logic - Modify it based on 
+your requirements
+
+when used correctly, ChatGPT can significantly improve your productivity.
