@@ -13,6 +13,8 @@ after_replace = text.replace("Java", "Python")
 print("Original String:", text)
 print("Replaced String:", after_replace)
 
+# Here if print the text variable then, we get original value of the text variable.
+print(text)
 
 # Note:
 # The replace() method returns a new string.

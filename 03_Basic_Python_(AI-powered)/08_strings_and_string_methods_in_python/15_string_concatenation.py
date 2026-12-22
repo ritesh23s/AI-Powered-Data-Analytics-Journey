@@ -1,7 +1,7 @@
 # *************** STRING CONCATENATION ***************
 
 # String Concatenation: It is used to combine two or more strings
-# using the + operator.
+# using the + (pluse) operator.
 
 # Syntax:
 # string_01 + string_02 + string_03 + ... + string_n
