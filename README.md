@@ -29,11 +29,11 @@ The purpose of this repository is to track my daily progress, practice concepts,
 |----------|--------|
 | 01. Introduction to Data Analytics | ✅ Completed |
 | 02. Basic Excel for Data Analytics | ✅ Completed |
-| 03. Basic Python (AI Powered) | 🟡 In Progress |
+| 03. Basic Python (AI Powered) | ✅ Completed |
 | 04. SQL for Data Analytics | ⏳ Upcoming |
 | 05. Advanced Python | ⏳ Upcoming |
 | 06. AI Tools for Data Analysts | ⏳ Upcoming |
-| 07. Advanced Excel | ⏳ Upcoming |
+| 07. Advanced Excel | 🟡 In Progress |
 | 08. Git & GitHub | ⏳ Upcoming |
 | 09. Web Development for Data Analysts | ⏳ Upcoming |
 | 10. Statistics for Data Analytics | ⏳ Upcoming |
