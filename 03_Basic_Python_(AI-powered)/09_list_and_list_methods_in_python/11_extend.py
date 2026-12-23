@@ -3,7 +3,7 @@
 # extend(): It is used to add all elements from another list to the end of a list.
 
 # Syntax:
-# variable_name.extend(other_list)
+# list_variable_name.extend(other_list)
 
 # Example:
 # 01).

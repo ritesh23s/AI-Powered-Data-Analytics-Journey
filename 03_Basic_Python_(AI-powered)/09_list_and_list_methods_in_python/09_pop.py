@@ -5,6 +5,8 @@
 # If an index is provided, it removes the element at that given index.
 # If no index is provided, it removes the element from the last.
 
+# It also returns the removed element.
+
 # Syntax:
 # variable_name.pop(index)
 

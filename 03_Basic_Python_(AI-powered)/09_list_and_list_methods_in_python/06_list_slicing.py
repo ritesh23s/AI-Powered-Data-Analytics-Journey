@@ -80,3 +80,10 @@ print(items[-4:-4])
 # This means Python moves from left to right.
 # Therefore, if the start index is greater than the end index,
 # Python returns an empty list ([]).
+
+
+# ********* Important Note: *********
+# List Slicing: It is used to extract a part (portion) of a list.
+
+# List slicing does not modify the original list.
+# It returns a new list containing the selected elements.

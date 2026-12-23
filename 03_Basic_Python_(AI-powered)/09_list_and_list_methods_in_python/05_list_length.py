@@ -1,6 +1,7 @@
 # ***************** LIST LENGTH *****************
 
 # List Length: The len() function is used to get the number of elements in a list.
+# or get the lenght os list.
 
 # Syntax:
 # len(variable_name)
