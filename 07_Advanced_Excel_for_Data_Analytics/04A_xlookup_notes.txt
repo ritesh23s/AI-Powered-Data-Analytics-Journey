@@ -1,0 +1,62 @@
+******************** XLOOKUP ******************** 
+*************************************************
+
+Xlookup stands for Cross Lookup.
+Xlookup is the modern replacement for vlookup and hlookup. it can search a value in a column or row and return a value from another column or row.
+
+Why data analysts like Xlookup:
+    01). It exact match by default (no more "forgot to type False").
+    02). It can look left or right (no column_index limitations).
+    03). It built-in if not found message.
+    04). It can return multiple columns at once(spills automatically).
+    05). It can search from last to first(useful for "latest value" problems)
+
+Syntax:
+    =xlookup(lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode])
+
+Here,
+    lookup_value: It is the value you want to find.
+    
+    lookup_array: Where to search (a single row or column).
+    
+    return_array: What to return (must be the same size as the lookup array).
+    
+    if_not_found (optional): What to show if there is no match.
+    
+    match_mode (optional):
+        0 = exact match (default).
+        -1 = exact or next smaller.
+        1 = exact or next larger.
+        2 = wildcard match (*, ?, ~)
+
+    search_mode (optional):
+        1 = search first to last (default).
+        -1 = search last to first. (great for "latest value" problems)
+
+
+"Note: 
+    1). We should always select the lookup_array and return_array with absolute refrences ($A$1:$D$100) or entire column refrences of lookup_array and return_array. for avoide N/A and error
+
+    2). When XLOOKUP is used to return multiple columns and no match is found, it will
+    return a #N/A error only in the formulla cell. the remaining spill cell stay 		
+    blank.
+	
+
+
+*************** Handle "not found" cleanly: ***************
+to show a friendly message instead of N/A when the lookup value is not found.
+
+xlookup has built-in if_not_found argument to handle this situation. 
+we can use it to show a friendly message instead of N/A when the lookup 
+value is not found.
+
+syntax:
+    =xlookup(lookup_value, lookup_array, return_array, "Message to show when not found")
+
+
+
+************ Wildcard match in Xlookup: ************
+it is used to search for a value with wildcard characters (*, ?, ~) in the lookup_array.
+syntax: 
+    =xlookup(lookup_value&"*", lookup_array, return_array, [if_not_found], 2)
+
