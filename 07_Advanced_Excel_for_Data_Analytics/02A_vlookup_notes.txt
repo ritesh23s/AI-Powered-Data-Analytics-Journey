@@ -1,0 +1,57 @@
+******************** VLOOKUP ******************** 
+*************************************************
+
+Vlookup stands for vertical lookup. it searches for a value in the first column
+of a table and returns a value from a column to the right(same row).
+
+In data analytics Vlookup commony used to:
+    01). match IDs(ProductID, EmployeeID, CustomerID) across tables.
+    02). bring in attributes like category, price, region, manager, etc.
+    03). enrich raw datasets before building pivots/charts.
+
+
+Syntax:
+    =vlookup(lookup_value, table_array, column_index_number, [range_lookup(True/false)])
+
+Here, 
+    # lookup_value: It is the value you want to find.
+    
+    # table_array: It is the lookup table range (the lookup column must be the first
+    columns of this range)
+
+    # column_index_number: which columns to returns(1 = first column of table_array)
+
+    # range_lookup:
+        False = exact match (commonly used when we try to value with vlookup)
+                we can also use 0 instead of False.
+
+        True = approximate match (requieres sorted lookup column).
+                we can also use 1 instead of True.
+
+
+Important for selecting table_array:
+    1). We should always select the table_array with absolute refrences ($A$1:$D$100) or entire column refrences (table_array_first_column:table_array_last_column/ A:D) to avoid errors (N/A).
+
+
+
+
+*************** Handle "not found" cleanly: ***************
+to show a friendly message instead of N/A when the lookup value is not found.
+
+01). Using IFNA function:
+Syntax:
+    =IFNA(VLOOKUP(lookup_value, table_array, column_index_number, [range_lookup]), "Message to show when not found")
+
+02). Using IFERROR function:
+Syntax:
+    =IFERROR(VLOOKUP(lookup_value, table_array, column_index_number, [range_lookup]), "Message to show when not found")
+    
+
+
+*************** Vlookup table refrences (selecting table_array): ***************
+We can also select the entire table when we selectng the table_array.
+Syntax:
+    =vlookup(lookup_value, select_entire_table[#All], column_index_number, [range_lookup])
+
+    After applying the vlookup in this way we can move any row inside the table and 
+    it will does not effect the vlookup result. 
