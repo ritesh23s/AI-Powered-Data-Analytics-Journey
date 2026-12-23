@@ -1,0 +1,14 @@
+******************** HLOOKUP ******************** 
+*************************************************
+Hlookup stands for Horizontal Lookup. It is used to searches for a value in the top row
+of a table and return a value from a row below(same columns).
+
+Hlookup is less common than vlookup beacause most datasets in excel are stored vertically.
+(header in the first row and data down rows). but it is still useful when your table is organized across columns(month across the top , KPIs in rows, etc.)
+
+Syntax:
+    =hlookup(lookup_value, table_array, row_index_number, [range_lookup(True/false)])
+
+
+Hlookup is also work like vlookup and apply all vlookup rules and tips.
+but the diffrence is that when we use hlookup we need to select the row_index_number instead of column_index_number.
