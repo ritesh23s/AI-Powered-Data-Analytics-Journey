@@ -1,0 +1,19 @@
+******************** REMOVE DUPLICATES IN EXCEL ******************** 
+*****************************************************************
+
+Remove duplicates is used to eliminate repeated valus from a dataset so that only unique
+records maintain.
+
+********** How to use Remove Duplicates in Excel **********
+Got to: Data tab --> Data tools --> Remove Duplicates
+Keyboard shortcut use: ALT + A + M
+
+How it Works:
+    When you use remove duplicates in excel.
+    01). It checks selected columns
+    02). Identifies duplicate rows
+    03). Keeps the first occurrence
+    04). Deletes all repeated entries.
+
+Note:
+    01). You can choose one or multiple columns to check for duplication.

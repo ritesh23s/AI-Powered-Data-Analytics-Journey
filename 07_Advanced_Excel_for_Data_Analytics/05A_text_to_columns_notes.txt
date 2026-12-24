@@ -1,0 +1,23 @@
+******************** TEXT TO COLUMN IN EXCEL ******************** 
+*****************************************************************
+
+It is the most important topic in excel.
+
+Text to columns is used to split data from one column into multiple columns using
+a delinmiter or fixed width. 
+
+
+********* Where to find text to columns in excel .?? *********
+Go to: Data tab --> Data tools --> Text to columns
+keyboard shortcut use: ALT + A + E
+
+There are two modes of text to columns in excel:
+    01). Delimited: It is used to split data based on a separator such as:
+        a). comma(,)
+        b). space( )
+        c). semicolon(;)
+        d). tab
+        e). other custom character.
+
+    02). Fixed width: It is used to split data based on character positions that you
+    manually define.

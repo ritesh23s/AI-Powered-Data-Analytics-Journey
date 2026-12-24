@@ -1,0 +1,26 @@
+******************** NOTES AND COMMENTS IN EXCEL ******************** 
+*********************************************************************
+
+Notes and comments are used to add extra information to a cell without changing the
+actual data inside the cell.
+
+
+***********************************************************************
+**************** HOW TO ADD NOTES AND CMMENTS IN EXCEL ****************
+***********************************************************************
+
+For adding a notes and comments in a cell:
+    Right-Click on a cell choose.
+        - New Note
+        - New Comment
+    Also you can use the review tab in the rebbo to add notes and comments.
+
+
+for notes:
+Go to: Review tab --> Notes --> New Note
+
+for comments:
+Go to: Review tab --> Comments --> New Comments.
+
+Note: Notes are available in all version of excel, while comments are a newer feature
+designed for collabration in Excel Online and Excel 365.
