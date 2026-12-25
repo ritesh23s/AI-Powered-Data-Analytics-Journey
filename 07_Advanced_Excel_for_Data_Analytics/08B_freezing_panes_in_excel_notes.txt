@@ -1,0 +1,38 @@
+******************** FREEZING PANES IN EXCEL ************************ 
+*********************************************************************
+
+Freeze Panes is used to lock specific rows or columns so they remain visible while
+you scroll through large datasets.
+
+
+
+******************************************************************
+**************** HWO TO USE FREEZE PANES IN EXCEL ****************
+******************************************************************
+Go to: View tab ---> freeze panes
+Keyboard Shortcut: ALT + W + F 
+
+Then,
+    here we will see three options.
+    01). Freeze Panes (Freeze both Rows and Columns)
+        {ALT + W + F + F}
+
+    02). Freez Top Row
+        {ALT + W + F + R}
+
+    03). Freeze First Column
+        {ALT + W + F + C}
+
+
+note:
+    01). Freeze Top Row and Freeze First Column cannot be used together.
+    02). To freeze both rows and columns at the same time, we must use the 
+         Freeze Panes option {ALT + W + F + F}.
+
+
+How it Works:
+    When you use Freeze Panes, Excel:
+        01). Locks selected rows above the active cell
+        02). Locks selected columns to the left of the active cell
+        03). Keeps frozen sections visible while scrolling
+        04). Applies freezing only to the current worksheet
