@@ -1,0 +1,38 @@
+******************** FIND AND REPLACE IN EXCEL ************************ 
+***********************************************************************
+
+Find and Replace is used to quickly search for specific data in a worksheet 
+and replace it with new data
+
+**********************************************************************
+**************** HWO TO USE FIND AND REPLACE IN EXCEL ****************
+**********************************************************************
+
+You can use the keyboard shortcuts:
+    01). Ctrl + f (For Find)
+    02). Ctrl + H (For Replace)
+
+
+Or you can navigate to:
+    01). Home tab → Editing → Find & Select → Find
+    01). Home tab → Editing → Find & Select → Replace
+
+
+There are four way to use find and replace in excel.
+    a). Using Find: It used to find the value in entire datasheet.
+        Shortcut: Ctrl + F
+
+    b). Using replace: It used to replace the one value to another value.
+        Shortcut: Ctrl + H 
+    
+    c). Replace All: If you want to replace all occurrences at once, we can use 
+                     the Replace All option
+                     Steps:
+                            1). Press Ctrl + H 
+                            2). Type Our find value in find
+                            3). Type What our replace value in Replace
+                            4). Click Replace Al
+
+    D). Find and Replace by Color Code: We can also search and replace cells based 
+                                        on their formatting, such as background color.
+        
