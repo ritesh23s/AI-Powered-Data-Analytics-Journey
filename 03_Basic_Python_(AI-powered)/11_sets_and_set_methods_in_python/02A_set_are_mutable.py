@@ -20,7 +20,7 @@ print(items)
 
 
 
-# ************* Add element in a set *************
+# ************* Remove element in a set *************
 # Example:
 # 01).
 names = {"shubham", "jone", "anil", "shivam"}
@@ -30,5 +30,5 @@ print(names)
 # {'shubham', 'anil', 'shivam'}
 
 # Note:
-# The original set is modified after using add().
+# The original set is modified after using add() and remove().
 # The order of elements in a set is not guaranteed.

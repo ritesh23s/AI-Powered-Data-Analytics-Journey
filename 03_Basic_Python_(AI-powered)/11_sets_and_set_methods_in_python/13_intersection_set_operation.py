@@ -20,6 +20,8 @@ b = {2, 4, 5, 6, 7, 8, 9, 10}
 result = a.intersection(b)
 print(result)
 
+# Output: {2, 4}
+
 # Note:
 # Only the elements that are present in both sets are included in the result.
 # The intersection() method does not modify the original sets.

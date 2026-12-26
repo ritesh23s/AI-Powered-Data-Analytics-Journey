@@ -17,10 +17,10 @@ numbers = {1, 2, 3, 4}
 names = {"Hemant", "Joy", "Umang"}
 
 print(numbers)
-# Output: {1, 2, 3, 4}
+# Possible Output: {1, 2, 3, 4}
 
 print(names)
-# Output: {'Hemant', 'Joy', 'Umang'}
+# Possible Output: {'Hemant', 'Joy', 'Umang'}
 
 # Note:
 # Sets do not allow duplicate elements.
@@ -34,5 +34,5 @@ numbers = {1, 2, 2, 3, 3, 4, 4}
 
 print(numbers)
 
-# Output: {1, 2, 3, 4}
-# Here it removes dublicate value
+# Possible Output: {1, 2, 3, 4}
+# Here it removes duplicate values

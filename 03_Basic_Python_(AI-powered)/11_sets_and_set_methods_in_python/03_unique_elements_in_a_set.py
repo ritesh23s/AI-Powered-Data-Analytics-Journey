@@ -34,4 +34,4 @@ print("The length of numbers:", len(numbers))
 # Note:
 # A set does not allow duplicate values.
 # Therefore, duplicate values are removed automatically.
-# The len() function then counts the unique elements in the set.
+# Then len() function then counts the unique elements in the set.

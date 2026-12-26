@@ -13,10 +13,10 @@ numbers = {1, 2, 3, 4}
 names = {"Shubham", "Dravin", "Anand"}
 
 print(numbers)
-# Output: {1, 2, 3, 4}
+# Possible Output: {1, 2, 3, 4}
 
 print(names)
-# Output: {'Shubham', 'Dravin', 'Anand'}
+# Possible Output: {'Shubham', 'Dravin', 'Anand'}
 
 
 
@@ -50,7 +50,7 @@ set_details = set(details)
 
 print(set_details)
 
-# Output:
+# Possible Output:
 # {'Shubham', 'Siwan', 2002}
 
 print("Type of details:", type(details))

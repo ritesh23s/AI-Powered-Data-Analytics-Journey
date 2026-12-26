@@ -50,8 +50,6 @@ print(details)
 details.update(["Siwan", "April"])
 
 
-
-
 # Wrong:
 # details.update(25)
 # An error will occur because 25 is a single integer value
