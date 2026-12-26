@@ -1,0 +1,22 @@
+******************** ADVANCE SORTING IN EXCEL ************************* 
+***********************************************************************
+
+Advanced Sorting is used to organize data based on multiple columns, custom 
+rules, or specific criteria beyond basic A–Z or Z–A sorting.
+
+
+**********************************************************************
+**************** HWO TO USE ADVANCE SORTING IN EXCEL ****************
+**********************************************************************
+
+You can access sorting from:
+    Go to: Data tab → Sort
+            or
+    Go to: Home tab → Editing → Sort & Filter → Custom Sort
+
+
+
+There are Three way to use Advanced Sorting in excel.
+    01). Sorting By Multiple Columns.
+    02). Sorting By Custom Order.
+    03). Sorting By Values Based On Conditions.

@@ -1,0 +1,30 @@
+******************** SUBTOTALS IN EXCEL ************************* 
+*****************************************************************
+
+Subtotals are used to automatically calculate totals (like Sum, Count, Average, etc.)
+for grouped data in a worksheet
+
+You can access Subtotal from:
+            Data tab → Outline group → Subtotal
+
+
+Important Step Before Subtotal:
+Before applying Subtotal, sort the data by the column you want to group.
+
+Steps to Sort:
+        1). Select the entire table
+        2). Go to Data tab
+        3). Click Sort
+        4). Sort by: Your Column 
+        5). Click OK
+
+
+Steps to Apply Subtotal:
+        1). Select the dataset
+        2). Go to Data tab ---> Outline
+        3). Click Subtotal
+        4). In the Subtotal dialog box:
+            a). At each change in: Your_column 
+            b). Use function: Yuor Function(sum, Average,Count etc)
+            c). Add subtotal to: Your_Column 
+        5). Click OK
