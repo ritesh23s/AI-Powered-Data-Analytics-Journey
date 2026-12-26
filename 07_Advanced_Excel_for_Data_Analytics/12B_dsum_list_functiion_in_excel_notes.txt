@@ -1,0 +1,20 @@
+******************** DSUM LIST FUNCTION IN EXCEL ************************* 
+**************************************************************************
+DSUM is used to calculate the sum of values in a database that meet specific criteria.
+
+Syntax: =DSUM(database, field, criteria)
+
+Arguments:
+1. database
+       a). The entire data including headers
+       b). The first row must contain column labels
+2. field
+        a). The column you want to sum
+        b). You can write:
+                 I). The column label in quotes --> "Salary"
+                                   or
+                 II). The column number ---> 5
+3. criteria
+     01). A separate range that contains conditions 
+     02). Must include the same headers as the database
+     03). Defines which rows should be included in the sum
