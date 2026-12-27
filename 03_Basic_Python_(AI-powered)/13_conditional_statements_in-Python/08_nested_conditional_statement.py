@@ -22,7 +22,7 @@ if age >= 18:
     if age >= 60:
         print("Senior citizen.")
     elif age >= 25:
-        print("Working age.")
+        print("Working professional.")
     else:
         print("College going student.")
 
