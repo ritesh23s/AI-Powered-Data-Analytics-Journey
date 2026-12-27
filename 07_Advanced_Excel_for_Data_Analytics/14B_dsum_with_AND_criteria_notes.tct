@@ -1,0 +1,16 @@
+************ DSUM LIST FUNCTION WITH AND CRITERIA ***************** 
+*******************************************************************
+
+In DSUM , when multiple conditions are written in the same row of the criteria
+range, Excel treats them as AND conditions.
+
+That means:
+ #). Same row → AND
+ #). Different rows → OR
+
+Syntax:
+    =DSUM(database, field, criteria)
+
+        01). database → Full table including headers
+        02). field → Column to sum (label in quotes or column number)
+        03). criteria → Range containing headers and conditions
