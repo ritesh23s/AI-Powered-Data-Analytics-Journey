@@ -1,0 +1,52 @@
+******************** DATA VALIDATION IN EXCEL ************************* 
+***********************************************************************
+
+Data Validation is used to control what type of data users can enter into a cell.
+It helps maintain data integrity and prevents errors by restricting input to specific
+types, ranges, or lists.
+
+
+HOW TO OPEN DATA VALIDATION: We can access it from:
+    Go to: Data Tab ---> Data Tools ---> Data Validation
+
+
+Creating a Basic Dropdown in Excel:
+    Let’s create a dropdown list for selecting a department
+
+
+Example:
+We want to create a dropdown for Any Column selection.
+
+Step 01).
+    First, type the list of dropdown anywhere in the sheet:
+        Like:
+        Behavior Column: 
+        
+        Good
+        Average
+        Below Agerage
+        Not Good
+
+Step 02).
+    a). Select the all cells where you want to create the dropdown
+    b). Go to: Data Tab ---> Data Validation
+    c). In the Settings Tab:
+            I). Allow: list
+            II). Source: Select the cells where you type the list of Behavior(anything)
+    d). Now Click OK
+
+
+There are multiple validation criteria which using in Allows Box at applying data validation:
+01). Any Values
+02). Whole Number
+03). list
+04). Decimal
+05). Date
+06). Time
+07). Text Length
+08). Custom
+
+
+
+
+

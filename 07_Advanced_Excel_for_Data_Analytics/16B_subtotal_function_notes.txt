@@ -1,0 +1,51 @@
+******************** THE SUBTOTAL FUNCTION IN EXCEL ************************* 
+*****************************************************************************
+
+The SUBTOTAL function is used to perform calculations on filtered data. 
+It can automatically ignore hidden rows depending on the function number you use.
+
+Syntax:
+    =SUBTOTAL(function_num, ref1, [ref2], ...)
+
+    Arguments:
+        01). function_num A number that tells Excel which calculation to perform.
+        02). ref1 The range of cells you want to calculate.
+        03). [ref2] Optional additional ranges
+
+
+Function Numbers:
+SUBTOTAL supports different operations using numbers.
+
+Basic Set which includes Manually Hidden Rows
+----------------------
+|    Function |Number|
+|    AVERAGE  |1     |
+|    COUNT    |2     |
+|    COUNTA   |3     |
+|    MAX      |4     |
+|    MIN      |5     |
+|    SUM      |9     |
+----------------------
+
+
+Ignore Manually Hidden Rows:
+    If you want to ignore both:
+      01). Filtered rows
+      02). Manually hidden rows
+            Use these numbers instead:
+----------------------
+|    Function |Number|
+|    AVERAGE  |101   |
+|    COUNT    |102   |
+|    COUNTA   |103   |
+|    MAX      |104   |
+|    MIN      |105   |
+|    SUM      |109   |
+----------------------
+
+
+
+
+Important Note: 
+01). The subtotal function does not concidered the hidden rows at calculation time.
+02). SUBTOTAL always ignores rows hidden by filtering.
