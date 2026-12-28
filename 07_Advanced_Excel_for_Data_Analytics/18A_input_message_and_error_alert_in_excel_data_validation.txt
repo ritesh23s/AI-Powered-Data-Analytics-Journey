@@ -1,0 +1,30 @@
+***** INPUT MESSAGE AND ERRPR ALERT IN EXCEL DATA VALIDATION ********** 
+***********************************************************************
+
+Input Message and Error Alert are features in Data Validation that guide users
+while entering data and show warnings when invalid data is entered.
+
+01). Input Message:
+    Input Message displays a small message when a user selects a cell.
+
+    Steps for creating Input Message:
+            01). Select the validated cell
+            02). Go to Data tab → Data Validation
+            03). Open the Input Message tab
+            04). Enter: 
+                    a). Title
+                    b). Input Message
+            5). Click OK
+
+
+02). Error Alert:
+    Error Alert shows a warning message when invalid data is entered.
+
+    Steps for creating Error Alert:
+            01). Select the validated cell
+            02). Go to Data tab → Data Validation
+            03). Open the Error Alert tab
+            04). Enter: 
+                    a). Title
+                    b). Error Message
+            5). Click OK
