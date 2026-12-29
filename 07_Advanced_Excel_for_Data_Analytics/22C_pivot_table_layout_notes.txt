@@ -1,0 +1,31 @@
+************** PIVOT TABLE LAYOUT ******************* 
+*****************************************************
+The PivotTable Fields panel contains four areas:
+    01). Filters
+    02). Columns
+    03). Rows
+    04). Values
+  
+You build a pivot table by dragging fields into these sections
+ 
+        01). Rows: It organize data vertically.
+        02). Columns: It organize data horizontally.
+        03). Values: It perform calculations such as totals or averages etc.
+        04). Filters: It allow filtering of the entire report
+
+
+******************************
+Changing the calculation type
+******************************
+The calculation used in the Values area can be changed.
+
+Click the value field → Value Field Settings
+You can choose different calculations such as: sum, max, average, min, count.
+
+For example: 
+    01). Sum: calculates the total salary
+    02). Average: calculates the average salary
+    03). Max: shows the highest salary
+    04). Count: counts how many records exist in that fiel
+
+    

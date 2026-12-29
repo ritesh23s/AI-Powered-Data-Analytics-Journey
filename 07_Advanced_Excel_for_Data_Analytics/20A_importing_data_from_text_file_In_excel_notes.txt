@@ -1,0 +1,25 @@
+***** IMPORTING DATA FROM TEXT FILES IN EXCEL ********** 
+********************************************************
+
+Importing data from text files allows you to bring large datasets into Excel in a
+structured and reliable way using Excel's Get Data feature.
+
+
+************************************
+How to Import a Text File into Excel
+************************************
+You can import a text file using the Get Data option.
+
+Go to: 
+    Data Tab → Get & Transform Data → Get Data → From File → From Text/CS
+
+Here are steps to import data in excel:
+Steps:
+    01). Go to the Data tab in Excel.
+    02). Click Get Data.
+    03). Select From File.
+    04). Click From Text/CSV.
+    05). Choose the: .txt file from your computer.
+    06). Click Import
+
+Excel will read the text file and load the data into the worksheet

@@ -1,0 +1,39 @@
+************** PIVOT TABLES IN EXCEL ******************* 
+********************************************************
+
+Pivot Tables are used to quickly summarize large datasets and generate reports
+without writing multiple formulas.
+
+They allow you to analyze data by selecting fields and organizing them 
+into rows, columns, and values
+
+
+***************************
+How to Create a Pivot Table
+***************************
+Step:
+    01). Firstly select your data.
+    02). Go to: Insert Tab --> Pivot Table
+            then, Excel will automatically detect the data range and you will see two options:
+            I). New Worksheet
+            II). Existing Worksheet
+
+                Select New Worksheet and click OK. Excel will create an empty pivot table and open the PivotTable Fields panel
+
+
+                
+*************************
+Why Pivot Tables Are Used
+*************************
+When working with large datasets, it can be difficult to manually calculate summaries.
+
+For example, you may want to answer questions like:
+    01). What is the total salary for each country?
+    02). How many employees belong to a specific category?
+    03). What is the average value of a field?
+
+You could write formulas such as DSUM, but if the question changes, the formulas
+also need to be changed. 
+Pivot Tables allow you to reorganize fields and generate
+different summaries instantly.
+
