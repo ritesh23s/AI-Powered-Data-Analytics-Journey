@@ -65,7 +65,7 @@ else:
     if age < 21:
         print("Loan Not Available - Age Requirement")
     else:
-        credit_score = float(input("Please enter your credit score: "))
+        credit_score = int(input("Please enter your credit score: "))
         if credit_score < 600:
             print("Loan Not Available - Low Credit Score")
         else:
