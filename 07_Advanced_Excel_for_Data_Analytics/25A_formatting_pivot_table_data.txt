@@ -1,0 +1,22 @@
+******** FORMATTING PIVOT TABLE DATA ************* 
+**************************************************
+
+Pivot Tables allow you to format values so the data is easier to read and understand.
+
+Note: Formatting can be applied directly from the Value Field Settings. 
+
+
+There are steps to applied formatting.
+Steps:
+    01). Right click any value inside the pivot table
+    02). Click Value Field Settings 
+            This opens the settings window for that value field.
+Then, 
+    Click on:  Number Format
+
+    03). Choose format
+    04). Click Ok.
+
+
+
+
