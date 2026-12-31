@@ -5,7 +5,7 @@
 # for each item in a sequence.
 
 # ********** IMPORTANT **********
-# for loops are commonly used for sequential traversal. for traversing
+# for loops are commonly used for sequential traversal for traversing
 # list, string, tuples, sets, dictionaries etc
 
 
