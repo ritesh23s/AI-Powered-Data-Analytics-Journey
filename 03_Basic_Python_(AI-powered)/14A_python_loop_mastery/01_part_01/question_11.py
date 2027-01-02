@@ -26,18 +26,49 @@
 # 6. Do not use any direct mathematical formula.
 
 # Solution 01: Using for loop
-n = int(input("Enter a number: "))
-forloop_devisible_number_by_3 = 0
-foorloop_devisible_number_by_5 = 0
+n = int(input("Enter number: "))
 
+divBy3_forloop = 0
+divBy5_forloop = 0
+
+for i in range(1, n+1):
+    if i%5 == 0 and i%3 == 0:
+        divBy3_forloop += 1
+        divBy5_forloop += 1
+    elif i%3 == 0:
+        divBy3_forloop += 1
+    elif i%5 == 0:
+        divBy5_forloop += 1
+
+# This is optimized version 
 # for i in range(1, n+1):
 #     if i%3 == 0:
-#         forloop_devisible_number_by_3 += 1
-#         continue
-print(f"Numbers divisible by 3 = {forloop_devisible_number_by_3}")
-print(f"Numbers divisible by 5 = {foorloop_devisible_number_by_5}")
+#         divBy3_forloop += 1
+#     if i%5 == 0:
+#         divBy5_forloop += 1
+
+
+print("Numbers divisible by 3 = ", divBy3_forloop)
+print("Numbers divisible by 5 = ", divBy5_forloop)
 
 # Solution 02: Using while loop
 
+num = int(input("Enter number: "))
 
-# This question is not completed.
+divBy3_whileloop = 0
+divBy5_whileloop = 0
+
+i = 1
+while i <= num:
+    if i%3 == 0 and i%5 == 0:
+        divBy3_whileloop += 1
+        divBy5_whileloop += 1
+    elif i%5 == 0:
+        divBy5_whileloop += 1
+    elif i%3 == 0:
+        divBy3_whileloop += 1
+    
+    i += 1
+
+print("Numbers divisible by 3 = ", divBy3_whileloop)
+print("Numbers divisible by 5 = ", divBy5_whileloop)
